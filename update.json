@@ -1,22 +1,22 @@
 {
   "app": {
     "package": "com.vietkit.tvremote",
-    "versionCode": 129,
-    "versionName": "2.6.10",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-2.6.10.apk",
-    "size": 14407687,
-    "sha256": "e5d1928c84a8a9f279366964bc1298d0a297d2566009812a46d8c48bd3ec7e6d"
+    "versionCode": 229,
+    "versionName": "3.4.32-community",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.32-community.apk",
+    "size": 50543605,
+    "sha256": "af2b4d586897db2531e970eca589d4db0eb7b0c3bf7d9e57c5e9c5691c6b9f35"
   },
   "tv": {
     "package": "com.vietkit.tvhome",
-    "versionCode": 45146,
-    "versionName": "b45146",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-2.6.10.apk",
-    "size": 994844,
-    "sha256": "a0f9999bfe7881cbe790df9244b6f9bdf5ad8107554a389ec4317aafcc0e253b"
+    "versionCode": 49040,
+    "versionName": "b49040",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.32-community.apk",
+    "size": 23606488,
+    "sha256": "0aa921d4514fca1b564719e8e7a7bac53804395b5954fec4baec5ffcaaa1fdab"
   },
   "notes": [
-    "Xem sạch: ô lối tắt tới trang xem phim mở bằng TV Nhà, chặn quảng cáo, cửa sổ bật lên và trang lạ; phim phát toàn màn hình bằng trình phát của TV, bỏ đoạn quảng cáo chèn trong video, nhớ chỗ đang xem.",
-    "Màn hình tự do báo rõ khi TV đang ở chế độ trẻ em: ô 🔒 chỉ hiện ở chế độ bố mẹ."
+    "Điều khiển TV & Giọng nói tiếng Việt (0 API): màn hình Remote ngay trên điện thoại (D-pad/Bàn di cảm ứng mượt qua ATVRP v2, gõ & tìm kiếm tiếng Việt đồng bộ theo app đang mở trên TV) và hỗ trợ dùng nút Google Assistant trên remote TV (kèm công tắc trả về gốc trong Quản lý TV).",
+    "Media & Kỷ niệm: xem phim gọn sạch từ nguồn của gia đình, khung ảnh Kỷ niệm, giữ đầy đủ các chốt bảo vệ trẻ em."
   ]
 }

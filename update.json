@@ -1,22 +1,23 @@
 {
   "app": {
     "package": "com.vietkit.tvremote",
-    "versionCode": 230,
-    "versionName": "3.4.33-community",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.33-community.apk",
-    "size": 50754429,
-    "sha256": "bc5c673276236fad815c80d59eb73b80a9176427aeba7700b16e2b5e6e6fbab8"
+    "versionCode": 231,
+    "versionName": "3.4.34-community",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.34-community.apk",
+    "size": 50774473,
+    "sha256": "24350745c4259c072980d571aece102b7aec3041b62d8db3ba792f35baf3d945"
   },
   "tv": {
     "package": "com.vietkit.tvhome",
-    "versionCode": 49105,
-    "versionName": "b49105",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.33-community.apk",
-    "size": 23702139,
-    "sha256": "2657b4c4cef379c23c2c8576c7eb8ec585b8e4c62476e568f217301c74393be3"
+    "versionCode": 49131,
+    "versionName": "b49131",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.34-community.apk",
+    "size": 23718524,
+    "sha256": "4f7ee9e6e125410bde78f429c2fca297360c5542ef5db9488bce69be6c7a6ff9"
   },
   "notes": [
-    "Bộ nhận diện TV Nhà mới: logo TV cổ điển ấm áp chuẩn Adaptive Icon (hỗ trợ cả Đơn sắc Android 13+) và Banner 16:9 chính thức cho Android TV / Google TV.",
-    "Cài đặt Media gọn và trung lập hoàn toàn: gộp kết nối nâng cao vào 1 ô tự nhận diện thông minh, bỏ toàn bộ ngôn ngữ thừa."
+    "Lột xác Media trên TV kiểu rạp phim: Sidebar trái tự bung tên, Hero Clearlogo + điểm IMDb, thẻ tập phim ảnh ngang 16:9 và Side Panel kính tối chọn luồng/phụ đề (bỏ sạch hộp thoại cũ).",
+    "Phim của bé (Chế độ Trẻ em): cho phép bố mẹ bật riêng từng addon hoạt hình sạch (và tự đặt tên), cách ly hoàn toàn phim người lớn, vẫn tính giờ xem & giờ ngủ.",
+    "Phụ đề chuẩn ngay từ giây đầu trên TV: nối OpenSubtitlesHash 64 KB + nút Khớp theo câu đang nói (Sync Line) + Silero VAD tự căn khớp offline."
   ]
 }

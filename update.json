@@ -1,23 +1,23 @@
 {
   "app": {
     "package": "com.vietkit.tvremote",
-    "versionCode": 231,
-    "versionName": "3.4.34-community",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.34-community.apk",
-    "size": 50774473,
-    "sha256": "24350745c4259c072980d571aece102b7aec3041b62d8db3ba792f35baf3d945"
+    "versionCode": 233,
+    "versionName": "3.4.36-community",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.36-community.apk",
+    "size": 55128537,
+    "sha256": "b42e3cbf62a217026269a75fe91bc2b7ddbb96dfdb185fa127e215e4dea444d9"
   },
   "tv": {
     "package": "com.vietkit.tvhome",
-    "versionCode": 49131,
-    "versionName": "b49131",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.34-community.apk",
-    "size": 23718524,
-    "sha256": "4f7ee9e6e125410bde78f429c2fca297360c5542ef5db9488bce69be6c7a6ff9"
+    "versionCode": 49457,
+    "versionName": "b49457",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.36-community.apk",
+    "size": 28624490,
+    "sha256": "6d64eb98b7f2e272687bc472ef103a8f266f79bf23a5b9b11f5bb270d3184656"
   },
   "notes": [
-    "Lột xác Media trên TV kiểu rạp phim: Sidebar trái tự bung tên, Hero Clearlogo + điểm IMDb, thẻ tập phim ảnh ngang 16:9 và Side Panel kính tối chọn luồng/phụ đề (bỏ sạch hộp thoại cũ).",
-    "Phim của bé (Chế độ Trẻ em): cho phép bố mẹ bật riêng từng addon hoạt hình sạch (và tự đặt tên), cách ly hoàn toàn phim người lớn, vẫn tính giờ xem & giờ ngủ.",
-    "Phụ đề chuẩn ngay từ giây đầu trên TV: nối OpenSubtitlesHash 64 KB + nút Khớp theo câu đang nói (Sync Line) + Silero VAD tự căn khớp offline."
+    "Giao diện TV: chọn ảnh riêng từ điện thoại cho Kính Lưới và Kính Chiều Sâu.",
+    "Ghim, ẩn và kéo đổi thứ tự ứng dụng cùng kênh VTV. Mục Đặt ô tự do trên TV cho phép dời và đổi cỡ từng ô.",
+    "Đố vui YouTube: phải đúng ngay lần chọn đầu ở từng câu mới xem tiếp. Nguồn Media dùng link phát trực tiếp từ JSON và plugin."
   ]
 }

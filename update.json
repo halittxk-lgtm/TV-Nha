@@ -1,23 +1,23 @@
 {
   "app": {
     "package": "com.vietkit.tvremote",
-    "versionCode": 233,
-    "versionName": "3.4.36-community",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.36-community.apk",
-    "size": 55128537,
-    "sha256": "b42e3cbf62a217026269a75fe91bc2b7ddbb96dfdb185fa127e215e4dea444d9"
+    "versionCode": 236,
+    "versionName": "3.4.39-community",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/TVNha-3.4.39-community.apk",
+    "size": 55163085,
+    "sha256": "7aa108c51dbf86cc74194211a312643d5887f932d4b01d933945a6e5e06be1ab"
   },
   "tv": {
     "package": "com.vietkit.tvhome",
-    "versionCode": 49457,
-    "versionName": "b49457",
-    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.36-community.apk",
-    "size": 28624490,
-    "sha256": "6d64eb98b7f2e272687bc472ef103a8f266f79bf23a5b9b11f5bb270d3184656"
+    "versionCode": 50977,
+    "versionName": "b50977",
+    "url": "https://raw.githubusercontent.com/halittxk-lgtm/TV-Nha/main/apk/tvnhatv-3.4.39-community.apk",
+    "size": 28628588,
+    "sha256": "b8c1451837b7a0391b2847a016b73f447f89d1dbf7b9f86040598b723fa84427"
   },
   "notes": [
-    "Giao diện TV: chọn ảnh riêng từ điện thoại cho Kính Lưới và Kính Chiều Sâu.",
-    "Ghim, ẩn và kéo đổi thứ tự ứng dụng cùng kênh VTV. Mục Đặt ô tự do trên TV cho phép dời và đổi cỡ từng ô.",
-    "Đố vui YouTube: phải đúng ngay lần chọn đầu ở từng câu mới xem tiếp. Nguồn Media dùng link phát trực tiếp từ JSON và plugin."
+    "Góc học có 3 chế độ đố vui tự động. Bố mẹ chọn Chỉ YouTube, Mọi ứng dụng hoặc Khi bật TV.",
+    "Bố mẹ tự đặt số phút thưởng mỗi lượt và quỹ thưởng mỗi ngày. Có thể đặt thêm giới hạn cho từng lượt và cả ngày.",
+    "Bé được thưởng một lần khi trả lời đúng tất cả ngay lần chọn đầu. Làm lại không được cộng thêm. Giờ ngủ và khóa TV vẫn giữ nguyên."
   ]
 }
